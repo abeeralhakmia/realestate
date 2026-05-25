@@ -1,0 +1,396 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+{% include 'header.html' %}
+
+	<!-- START PRELOADER -->
+	<div class="preloader">
+		<div class="status">
+			<div class="status-mes"></div>
+		</div>
+	</div>
+	<!-- END PRELOADER -->
+
+	<!-- START NAVBAR -->
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close mt-3">
+				<span class="icon-close2 js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	<header class="site-navbar js-sticky-header site-navbar-target" role="banner">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-6 col-xl-2">
+					<h1 class="mb-0 site-logo"><a href="index.html"><img src="{static 'assets/img/logo.png' %}" alt=""></a></h1>
+				</div>
+				<div class="col-12 col-md-10 d-none d-xl-block">
+					<nav class="site-navigation position-relative text-right" role="navigation">
+						<ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+							<li class="has-children">
+								<a href="index.html" class="nav-link">Home</a>
+								<ul class="dropdown">
+									<li><a href="index_map.html" class="nav-link">Home Map</a></li>
+									<li><a href="index_parallax.html" class="nav-link">Home Parallax</a></li>
+									<li><a href="index_slideshow.html" class="nav-link">Home Slider</a></li>
+									<li><a href="index_video.html" class="nav-link">Home video</a></li>
+								</ul>
+							</li>
+							<li><a class="nav-link" href="about.html">about</a></li>
+							<li class="has-children">
+								<a href="property.html" class="nav-link">Property</a>
+								<ul class="dropdown">
+									<li><a href="property-details.html" class="nav-link">Property Details</a></li>
+								</ul>
+							</li>
+							<li><a href="gallery.html">Gallery</a></li>
+							<li class="has-children">
+								<a href="#" class="nav-link">Pages</a>
+								<ul class="dropdown">
+									<li><a href="agent_profile.html" class="nav-link">agent profile</a></li>
+									<li><a href="login.html" class="nav-link">login page</a></li>
+									<li><a href="register.html" class="nav-link">register page</a></li>
+									<li><a href="faq.html" class="nav-link">Faqs</a></li>
+									<li><a href="404.html" class="nav-link">404 page</a></li>
+								</ul>
+							</li>
+							<li class="has-children">
+								<a href="blog.html" class="nav-link">Blog</a>
+								<ul class="dropdown">
+									<li><a href="blog.html" class="nav-link">Blog Post</a></li>
+									<li><a href="blog-post.html" class="nav-link">Blog Single</a></li>
+								</ul>
+							</li>
+							<li><a class="nav-link" href="contact.html">Contact</a></li>
+						</ul>
+					</nav>
+				</div>
+				<div class="col-6 d-inline-block d-xl-none ml-md-0 py-3" style="position: relative; top: 3px;">
+					<a href="#" class="site-menu-toggle js-menu-toggle float-right"><span
+							class="icon-menu h3"></span></a>
+				</div>
+			</div>
+		</div>
+	</header>
+	<!-- END NAVBAR-->
+
+	<!-- START SECTION TOP -->
+	<section class="section-top">
+		<div class="container">
+			<div class="col-lg-10 offset-lg-1 col-xs-12 text-center">
+				<div class="section-top-title wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.3s"
+					data-wow-offset="0">
+					<h1>Property</h1>
+				</div><!-- //.HERO-TEXT -->
+			</div><!--- END COL -->
+		</div><!--- END CONTAINER -->
+	</section>
+	<!-- END SECTION TOP -->
+
+	<!-- START PROPERTY -->
+	<section class="template_property">
+		<div class="container">
+			<div class="section-title text-center wow zoomIn">
+				<h2>Latest listing</h2>
+				<div></div>
+			</div>
+			<div class="row">
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/1.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Lodgeville Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/2.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Rinehart Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/3.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Brighton Circle Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/4.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Lynn Ogden Lane</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/5.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">2045 B Street</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/6.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">White Maria Street</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+			</div><!--- END ROW -->
+		</div><!--- END CONTAINER -->
+	</section>
+	<!-- END  PROPERTY -->
+
+	<!-- START PROPERTY -->
+	<section class="template_property section-padding">
+		<div class="container">
+			<div class="section-title  text-center wow zoomIn">
+				<h2>Latest for Rent</h2>
+				<div></div>
+			</div>
+			<div class="row">
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/1.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Lodgeville Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/2.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Rinehart Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/3.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Brighton Circle Road</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/4.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">Lynn Ogden Lane</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/5.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">2045 B Street</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-md-4 col-sm-12 col-xs-12">
+					<div class="single_property">
+						<img src="{static 'assets/img/property/6.jpg' %}" class="img-fluid" alt="" />
+						<div class="single_property_description text-center">
+							<span><i class="fa fa-object-group"></i> 900 sq ft</span>
+							<span><i class="fa fa-bed"></i> 4 Badrooms</span>
+							<span><i class="fa fa-star-o"></i> 2 Baths</span>
+						</div>
+						<div class="single_property_content">
+							<h4><a href="#">White Maria Street</a></h4>
+							<p>Lorem Ipsum is not simply random text. It has roots in a piece of classical. </p>
+
+						</div>
+						<div class="single_property_price">
+							High Meadow Lane Mount Pleasant <span>$ 170,000</span>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</div>
+					</div>
+				</div><!--- END COL -->
+			</div><!--- END ROW -->
+		</div><!--- END CONTAINER -->
+	</section>
+	<!-- END  PROPERTY -->
+
+	{% include 'footer.html' %}
+	{% endblock %}
