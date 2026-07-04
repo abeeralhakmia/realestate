@@ -123,8 +123,16 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
     BASE_DIR / "static",
 ]
-
+#4
 # الرابط الذي سيظهر في المتصفح (مثلاً: /media/properties/image.jpg)
 MEDIA_URL = '/media/'
+#لنتبيه الجانغو اننا قمنا بتغيرر موقع اليوز ن الافتراضي auth الى الكلاس يوزر بالموديل
+AUTH_USER_MODEL = 'users.User'     #5
+#6
+LOGIN_REDIRECT_URL='/users/agent_profile/'
+#7
+LOGOUT_REDIRECT_URL='/core/index/'
 
-AUTH_USER_MODEL='users.CustomUser'
+
+# LOGIN_URL = 'login' 
+# LOGOUT_URL = 'logout'

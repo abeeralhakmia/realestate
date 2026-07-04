@@ -7,6 +7,13 @@
 	<!-- END PRELOADER -->
 
 	<!-- START NAVBAR -->
+	{% if User.is_authenticated  %}
+	   < href="{% url 'core:profile' %}"> profile </a>
+	   < href="{% url 'core:logout' %}"> logout </a>
+	{% else %}
+	  <a href="{% url 'users:login' %}">login</a> 
+       <a href="{% url 'users:register' %}">register</a> 
+	{% endif %} 
 	<div class="site-mobile-menu site-navbar-target">
 		<div class="site-mobile-menu-header">
 			<div class="site-mobile-menu-close mt-3">

@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block body_content %}
+    {% include 'header.html' %}
+
+    <section class="section-top" style="background: #333; padding: 40px 0;">
+        <div class="container text-center">
+            <h1 style="color: white; margin: 0;">Professional Vendor Registration</h1>
+            <p style="color: #ccc; margin-top: 10px;">Provide your agency information to start publishing property listings on our platform.</p>
+        </div>
+    </section>
+
+    <div class="container my-5" style="max-width: 850px; padding: 20px;">
+        <!-- عارض الرسائل والتنبيهات -->
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+
+        <div class="card shadow" style="border-radius: 12px; border: 1px solid #e3e3e3; background: #ffffff;">
+            <div class="card-header text-white p-4" style="background-color: #2c3e50; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                <h4 class="mb-0"><i class="fa fa-briefcase"></i> Vendor Account Application Form</h4>
+                <small>All fields marked with (*) are necessary for verification.</small>
+            </div>
+
+            <div class="card-body p-5">
+                <form method="POST" enctype="multipart/form-data">
+                    {% csrf_token %}
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label font-weight-bold text-dark">Agency / Brand Name *</label>
+                            {{ form.agency_name }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label font-weight-bold text-dark">Commercial Registration / Tax ID</label>
+                            {{ form.commercial_registration }}
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label font-weight-bold text-dark">Business Phone Number *</label>
+                            {{ form.phone_number }}
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label font-weight-bold text-dark">Years of Experience *</label>
+                            {{ form.years_of_experience }}
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label font-weight-bold text-dark">Office/Agency Full Address *</label>
+                        {{ form.business_address }}
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label font-weight-bold text-dark">Website or Professional Profile Link</label>
+                        {{ form.website_url }}
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label font-weight-bold text-dark">Detailed Agency Profile & Strategy *</label>
+                        {{ form.about_agency }}
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label font-weight-bold text-dark">Upload Legal Documents (License/ID/Tax Card) *</label>
+                        <div style="border: 1px dashed #ced4da; padding: 15px; border-radius: 5px; background: #f8f9fa;">
+                            {{ form.supporting_document }}
+                        </div>
+                    </div>
+
+                    <hr>
+                    <div class="d-grid gap-2 text-center mt-4">
+                        <button type="submit" class="btn btn-success btn-lg px-5" style="background-color: #28a745; border: none; font-size: 18px; border-radius: 5px;">
+                            Submit Application for Verification
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    {% include 'footer.html' %}
+{% endblock %}

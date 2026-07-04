@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+{% include 'header.html' %}
+
+	<!-- START SECTION TOP -->
+	<section class="section-top">
+		<div class="container">
+			<div class="col-lg-10 offset-lg-1 col-xs-12 text-center">
+				<div class="section-top-title wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.3s"
+					data-wow-offset="0">
+					<h1>Register Page</h1>
+				</div><!-- //.HERO-TEXT -->
+			</div><!--- END COL -->
+		</div><!--- END CONTAINER -->
+	</section>
+	<!-- END SECTION TOP -->
+
+	<!-- START REGISTER -->
+	<section class="login_register section-padding">
+		
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6 offset-lg-3 col-sm-12 col-xs-12">
+					<div class="register">
+						<h4 class="login_register_title">Create a new account:</h4>
+						<div class="form-group">
+							<form method="post" novalidate>
+	                             {% csrf_token %}
+								 
+                       <!-- إظهار الأخطاء العامة إن وجدت -->
+                       {% if form.non_field_errors %}
+                          <div class="alert alert-danger">
+                             {{ form.non_field_errors }}
+                          </div>
+                       {% endif %}
+							{% comment %} <input type="text" id="contact-name" class=" form-control requiredField input-label"
+								placeholder="Username" name="name"> {% endcomment %}	
+						</div>
+						<div class="form-group">
+							{% comment %} <input type="text" id="contact-name" class=" form-control requiredField input-label"
+								placeholder="Enter Name" name="name"> {% endcomment %}
+							{{ form.username }}
+                            {% if form.username.errors %}
+						         <small class="text-danger">{{ form.username.errors }}</small>
+						    {% endif %}
+						</div>
+						 <div class="row">
+                          <div class="col-md-6">
+                             <div class="form-group">
+                                {{ form.first_name }}
+                                {% if form.first_name.errors %}<small class="text-danger">{{ form.first_name.errors }}</small>{% endif %}
+                             </div>
+                          </div>
+                          <div class="col-md-6">
+                             <div class="form-group">
+                                {{ form.last_name }}
+                                {% if form.last_name.errors %}<small class="text-danger">{{ form.last_name.errors }}</small>{% endif %}
+                             </div>
+                          </div>
+                       </div>
+
+						<div class="form-group">
+							{% comment %} <input type="email" id="contact-email" class="form-control requiredField input-label"
+								placeholder="Enter Email" name="email"> {% endcomment %}
+							 {{ form.email }}
+                             {% if form.email.errors %}
+						       <small class="text-danger">{{ form.email.errors }}</small>
+						     {% endif %}
+						</div>
+						<div class="form-group">
+							{% comment %} <input type="password" id="contact-email" class="form-control requiredField input-label"
+								placeholder="Enter Password" name="password"> {% endcomment %}
+							 {{ form.password1}}
+                             {% if form.password1.errors %}
+							 <!-- هنا ستظهر رسائل مثل: "كلمة المرور شائعة جداً" أو "قصيرة جداً" -->
+							     <small class="text-danger">{{ error }}</small>
+							 {% endif %}
+						</div>
+						<!-- حقل تأكيد الباسورد -->
+                       <div class="form-group">
+                          {{ form.password2 }}
+                          {% if form.password2.errors %}
+                             {% for error in form.password2.errors %}
+                                <small class="text-danger d-block">{{ error }}</small>
+                             {% endfor %}
+                          {% endif %}
+                       </div>
+
+						<div class="form-group col-md-12 mbnone">
+                             
+			 				    <button class="btn btn-contact-bg" type="submit" name="submit">signup now</button>
+							</form>
+						</div>
+					</div>
+				</div><!--- END COL -->
+			</div><!--- END ROW -->
+		</div><!--- END CONTAINER -->
+	
+	</section>
+	<!-- END REGISTER -->
+
+	{% include 'footer.html' %}
+	{% endblock %}

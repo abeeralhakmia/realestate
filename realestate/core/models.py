@@ -10,3 +10,8 @@ class ContactUs(models.Model):
     
     def __str__(self):
         return self.email 
+    
+
+#1
+# class IndexPage(models.Model):
+#     email=models.EmailField()

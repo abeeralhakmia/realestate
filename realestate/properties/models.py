@@ -8,10 +8,14 @@ class Cartegory(models.Model):
        ('family','family'),
    ]
    name=models.CharField(max_length=300,choices=x)     
+   def __str__(self):
+        return self.name
 
 
 class PropertyType(models.Model):
     name=models.CharField(max_length=200)
+    def __str__(self):
+         return self.name
 
 
 
@@ -25,6 +29,8 @@ class Properties(models.Model):
     # distance_from_center=models.BooleanField(default=True)
     # main_image=models.ImageField(upload_to='media\properties')
     # owner=models.ForeignKey(settings.AUTH_USER_MODEL,on_delete=models.PROTECT)
+    def __str__(self):
+         return self.title
 
 class PropertyImage(models.Model):
     image=models.ImageField(upload_to='media\properties')
